@@ -29,12 +29,12 @@
 * Depuis la "page d'accueil du repository" > projects > new project
 * Nom du projet = backlog > create project
 * Créer des colonnes
-** Add column > choisir le nom (ici "grainerie") > create column
-** Add column > choisir le nom (ici "cueillette") > create column
+* * Add column > choisir le nom (ici "grainerie") > create column
+* * Add column > choisir le nom (ici "cueillette") > create column
 *Créer une note dans une colonne 
-** Ajouter un souhait, une fonctionnalité souhaitée (ici "afficher une question") > add
-*Convertir la note en issue
-** Cliquer sur les "..." à droite de la note > convert to issue
+* * Ajouter un souhait, une fonctionnalité souhaitée (ici "afficher une question") > add
+* Convertir la note en issue
+* * Cliquer sur les "..." à droite de la note > convert to issue
 
 
 
