@@ -5,7 +5,7 @@
 * Aller sur Github (https://github.com/)
 * Me connecter
 * Créer un repository
- * nommer le repository
+* * * nommer le repository
 
 
 ![](https://i.imgur.com/KlgQ3qr.png)
