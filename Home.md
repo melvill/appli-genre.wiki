@@ -1,6 +1,6 @@
 # Welcome to the appli-genre wiki!
 
-## Ce que j'ai fait ce soir (20/03/18) 👍  _La prémice_ en méthodologie SCRUM
+## Ce que j'ai fait ce soir (20/03/18) : _La prémice_ en méthodologie SCRUM
 
 * Aller sur Github (https://github.com/)
 * Se connecter
