@@ -21,6 +21,7 @@
 * Cliquer sur le nom du repository souhaité
 **Soit your profile > repositories
 **Soit depuis la page d'accueil > your repositories (en bas à droite)
+* Puis settings > collaborators > _chercher le nom (ou adresse mail) de la personne à ajouter_ > add collaborator
 ![](https://i.imgur.com/kEU8YNx.png)
 
 
