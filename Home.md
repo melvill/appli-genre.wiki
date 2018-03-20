@@ -8,10 +8,11 @@
 
 ![](https://i.imgur.com/KlgQ3qr.png)
 
-> [comment faire pour convertir une image ici ? cf "format alt text" ? car elle est en local -> fonctionne avec hackmd]
+> [Q : comment faire pour convertir une image ici ? cf "format alt text" ? car elle est en local -> fonctionne avec hackmd]
 
 * nommer le repository
-* Initialize this repository with a README 
+* Cocher "Initialize this repository with a README"
+> Pourquoi ? 
 * Choisir une licence (MIT --> très ouverte)
 > cf image ci-dessous
 
