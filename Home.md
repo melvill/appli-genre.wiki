@@ -30,7 +30,7 @@
 * Nom du projet = backlog > create project
 * Créer des colonnes
 * * Add column > choisir le nom (ici "grainerie") > create column
-> [comment décaler (tab) une unordered list ?]
+> [comment décaler (tab) une unordered list sans avoir le premier point en doublon ?]
 * * Add column > choisir le nom (ici "cueillette") > create column
 > sorte de kanban ?
 * Créer une note dans une colonne 
