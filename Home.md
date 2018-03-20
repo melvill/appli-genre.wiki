@@ -35,7 +35,7 @@
 > sorte de kanban ?
 * Créer une note dans une colonne 
 * * Cliquer sur le "+" à droite de la colonne > Ajouter un souhait, une fonctionnalité souhaitée (ici "afficher une question") > add
-* Convertir la note en issue
+* Convertir la note en issue (OU créer directerment une issue depuis page d'accueil du repository > issues > new issue)
 * * Cliquer sur les "..." à droite de la note > convert to issue
 * Compléter l'issue (ajouter des caractéristiques, attributs de la fonctionnalité)
 * * Cliquer sur l'issue > noter une caractéristique en commentaire sous forme de case à cocher avec [ espace ] devant > comment
