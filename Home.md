@@ -9,13 +9,19 @@
 ![](https://i.imgur.com/KlgQ3qr.png)
 > [Q : comment faire pour convertir une image ici ? cf "format alt text" ? car elle est en local -> fonctionne avec hackmd]
 
-* nommer le repository
+* Nommer le repository
 * Cocher "Initialize this repository with a README"
 > Pourquoi ? 
 * Choisir une licence (MIT --> très ouverte)
 
 ![](https://i.imgur.com/2OtehD6.png)
 
+### Ajouter un/des collaborateur·trice·s
+
+* Cliquer sur le nom du repository souhaité
+**Soit your profile > repositories
+**Soit depuis la page d'accueil > your repositories (en bas à droite)
+![](https://i.imgur.com/kEU8YNx.png)
 
 
 
