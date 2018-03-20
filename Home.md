@@ -24,7 +24,7 @@
 * Puis settings > collaborators > _chercher le nom (ou adresse mail) de la personne à ajouter_ > add collaborator
 ![](https://i.imgur.com/kEU8YNx.png)
 
-### 3. Créer un backlog (pour les user stories)
+### 3. Créer un backlog (pour les user stories - bases du projet)
 
 * Depuis la "page d'accueil du repository" > projects > new project
 * Nom du projet = backlog > create project
@@ -32,6 +32,7 @@
 * * Add column > choisir le nom (ici "grainerie") > create column
 > [comment décaler (tab) une unordered list ?]
 * * Add column > choisir le nom (ici "cueillette") > create column
+> sorte de kanban ?
 * Créer une note dans une colonne 
 * * Cliquer sur le "+" à droite de la colonne > Ajouter un souhait, une fonctionnalité souhaitée (ici "afficher une question") > add
 * Convertir la note en issue
