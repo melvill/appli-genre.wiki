@@ -7,7 +7,8 @@
 - Créer un repository
 
 ![](https://i.imgur.com/f15l6d7.png)
-![](repo.png)
+> [comment faire pour convertir une image ici ? cf "format alt text" ? car elle est en local -> fonctionne avec hackmd]
+
 
 ajouter une licence
 
