@@ -2,9 +2,11 @@
 
 ## Ce que j'ai fait ce soir (20/03/18)
 
-- Aller sur Github (https://github.com/)
-- Me connecter
-- Créer un repository
+* Aller sur Github (https://github.com/)
+* Me connecter
+* Créer un repository
+* * nommer le repository
+
 
 ![](https://i.imgur.com/KlgQ3qr.png)
 
