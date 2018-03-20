@@ -4,17 +4,15 @@
 
 * Aller sur Github (https://github.com/)
 * Me connecter
-* Créer un repository
-
+### Créer un repository
+* Cliquer sur "new repository" depuis la page d'accueil ou sur mon profile > repositories > new (à droite)
 ![](https://i.imgur.com/KlgQ3qr.png)
-
 > [Q : comment faire pour convertir une image ici ? cf "format alt text" ? car elle est en local -> fonctionne avec hackmd]
 
 * nommer le repository
 * Cocher "Initialize this repository with a README"
 > Pourquoi ? 
 * Choisir une licence (MIT --> très ouverte)
-> cf image ci-dessous
 
 ![](https://i.imgur.com/2OtehD6.png)
 
