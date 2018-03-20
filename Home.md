@@ -2,6 +2,8 @@
 
 ## Ce que j'ai fait ce soir (20/03/18)
 
+_Prémice_ en méthodologie SCRUM
+
 * Aller sur Github (https://github.com/)
 * Se connecter
 ### 1. Créer un repository
@@ -37,7 +39,7 @@
 * * Cliquer sur les "..." à droite de la note > convert to issue
 * Compléter l'issue (ajouter des caractéristiques, attributs de la fonctionnalité)
 * * Cliquer sur l'issue > noter une caractéristique en commentaire sous forme de case à cocher avec [ espace ] devant > comment
-* * Pour ajouter à la liste --> cliquer sur l'issue > edit comment > ajouer une caractéristique > update comment
+* * Pour ajouter à la liste --> cliquer sur l'issue > edit comment > ajouter une caractéristique > update comment
 
 
 
