@@ -1,8 +1,6 @@
 # Welcome to the appli-genre wiki!
 
-## Ce que j'ai fait ce soir (20/03/18)
-
-_Prémice_ en méthodologie SCRUM
+## Ce que j'ai fait ce soir (20/03/18) 👍  _La prémice_ en méthodologie SCRUM
 
 * Aller sur Github (https://github.com/)
 * Se connecter
@@ -32,6 +30,7 @@ _Prémice_ en méthodologie SCRUM
 * Nom du projet = backlog > create project
 * Créer des colonnes
 * * Add column > choisir le nom (ici "grainerie") > create column
+> [comment décaler (tab) une unordered list ?]
 * * Add column > choisir le nom (ici "cueillette") > create column
 * Créer une note dans une colonne 
 * * Cliquer sur le "+" à droite de la colonne > Ajouter un souhait, une fonctionnalité souhaitée (ici "afficher une question") > add
