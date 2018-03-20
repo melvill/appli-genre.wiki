@@ -2,6 +2,13 @@
 
 ## Ce que j'ai fait ce soir (20/03/18) : _La prémice_ en méthodologie SCRUM
 
+--> Créer une application pour que les enfants puissent interroger leurs représentations autour des questions de genre, basée sur les planches pdf suivantes
+garçons :
+https://mamanrodardeblog.files.wordpress.com/2017/09/depliants-antisexistes-garccca7ons.pdf
+filles :
+https://mamanrodardeblog.files.wordpress.com/2017/09/depliants-antisexistes-filles1.pdf
+https://mamanrodardeblog.files.wordpress.com/2017/09/depliants-antisexistes-filles2.pdf
+
 * Aller sur Github (https://github.com/)
 * Se connecter
 ### 1. Créer un repository
